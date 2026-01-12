@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brothers Perfumaria | Elegância </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./fotos_usadas/brothers.jpg" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="./fotos_usadas/brothers.jpg" alt="Logo" class="logo-img"> <div class="logo-text">BROTHER'S <span>PERFUMARIA</span></div>
+            </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#">Início</a></li>
+                <li><a href="#produtos">Fragrâncias</a></li>
+                <li><a href="#" id="cart-icon"> Carrinho (<span id="cart-count">0</span>)</a></li>
+            </ul>
+
+            <div class="mobile-menu" id="mobile-menu">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Descubra sua Essência</h1>
+            <p>Perfumaria, produtos de beleza e semijoias.</p>
+            <p>Aqui você encontra o aroma e a qualidade que deseja!</p>
+            <a href="#produtos" class="btn-hero">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <main id="produtos" class="container">
+        <h2 class="section-title">Destaques da Semana</h2>
+        <div class="product-grid" id="product-list">
+            </div>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Seu Carrinho</h3>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                Total: <span>R$ <span id="total-price">0.00</span></span>
+            </div>
+            <button class="btn-checkout">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Brothers Perfumaria - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
